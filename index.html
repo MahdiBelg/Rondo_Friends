@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rondo Friends • Camping</title>
+  <meta name="description" content="Rondo Friends — club de camping. Inscrivez-vous facilement." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Accueil Rondo Friends">
+      <span class="logo-badge">RF</span>
+      <span class="logo-text">Rondo Friends</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#accueil" class="nav-link">Accueil</a>
+      <a href="#apropos" class="nav-link">À propos</a>
+      <a href="inscription.html" class="nav-link nav-cta">Inscription</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </header>
+
+  <div class="menu-mobile" id="menuMobile" hidden>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="inscription.html">Inscription</a>
+  </div>
+
+  <main class="container" id="accueil">
+    <section class="hero">
+      <div class="hero-left">
+        <p class="tag">🌿 Nature • Camping • Aventure</p>
+        <h1>Vivez l’aventure avec <span class="accent">Rondo Friends</span>.</h1>
+        <p class="sub">
+          Inscrivez-vous en quelques secondes et rejoignez nos prochains voyages camping.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="inscription.html">S’inscrire</a>
+          <a class="btn ghost" href="#apropos">Découvrir</a>
+        </div>
+
+        <div class="stats">
+          <div class="card">
+            <p class="label">Vos inscriptions</p>
+            <p class="value" id="count">0</p>
+            <p class="hint">Enregistré sur cet appareil</p>
+          </div>
+
+          <div class="card">
+            <p class="label">Dernière inscription</p>
+            <p class="value" id="last">—</p>
+            <p class="hint">Enregistré sur cet appareil</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="nature-card">
+          <div class="nature-overlay">
+            <p class="overlay-title">Prochaine sortie</p>
+            <p class="overlay-sub">Annonce sur Facebook ✨</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <h2>À propos</h2>
+      <p class="sub">
+        Rondo Friends est un groupe de camping : organisation, sécurité, bonne ambiance et découverte.
+      </p>
+
+      <div class="grid">
+        <div class="info">
+          <h3>Organisation</h3>
+          <p>Inscription simple, rapide, claire.</p>
+        </div>
+        <div class="info">
+          <h3>Communauté</h3>
+          <p>Rencontrez de nouvelles personnes et créez des souvenirs.</p>
+        </div>
+        <div class="info">
+          <h3>Nature</h3>
+          <p>Des sorties pour respirer, explorer, profiter.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <p>© <span id="year"></span> Rondo Friends</p>
+      <p class="small">HTML • CSS • JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

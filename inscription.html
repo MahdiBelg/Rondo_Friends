@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription • Rondo Friends</title>
+  <meta name="description" content="Formulaire d'inscription Rondo Friends." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Accueil Rondo Friends">
+      <span class="logo-badge">RF</span>
+      <span class="logo-text">Rondo Friends</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html#accueil" class="nav-link">Accueil</a>
+      <a href="index.html#apropos" class="nav-link">À propos</a>
+      <a href="inscription.html" class="nav-link nav-cta">Inscription</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </header>
+
+  <div class="menu-mobile" id="menuMobile" hidden>
+    <a href="index.html#accueil">Accueil</a>
+    <a href="index.html#apropos">À propos</a>
+    <a href="inscription.html">Inscription</a>
+  </div>
+
+  <main class="container" style="padding: 22px 0 50px;">
+    <section class="form-wrap">
+      <div class="form-head">
+        <h1 style="margin:0;">Inscription</h1>
+        <p class="sub" style="margin-top:10px;">
+          Remplis le formulaire. Après validation, ton compteur d’inscriptions augmente.
+        </p>
+      </div>
+      <!-- OPTIONS FORM SUBMIT (invisible) -->
+      <input type="hidden" name="_subject" value="Nouvelle inscription - Rondo Friends">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+
+      <form class="form" action="https://formsubmit.co/randofriends@gmail.com" method="POST">
+        <label class="field">
+          <span>Nom & Prénom</span>
+          <input type="text" name="nom" placeholder="Ex: Ahmed Ben Ali" required minlength="3" />
+        </label>
+
+        <label class="field">
+          <span>Téléphone</span>
+          <input type="tel" name="tel" placeholder="Ex: +216 12 345 678" required minlength="6" />
+        </label>
+
+        <label class="field">
+          <span>villes</span>
+          <input type="text" name="Pays" placeholder="Ex: Monastir" required minlength="2" />
+        </label>
+
+        <label class="field">
+          <span>CIN</span>
+          <input type="text" name="cin" placeholder="Ex: 12345678" required minlength="6" />
+        </label>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Valider</button>
+          <a class="btn ghost" href="index.html">Retour</a>
+          <p id="message" class="small" style="margin:0;"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
